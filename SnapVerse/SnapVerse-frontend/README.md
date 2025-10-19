@@ -495,7 +495,5 @@ await postService.createPost(
 - ◦ WebSocket для real-time сообщений
 - ◦ Оптимизация performance
 - ◦ Unit/мокумрующие тесты 
-
-## 📝 Лицензия
-
+m
 MIT © [АВТОР_ПРОЕКТА] 2024

@@ -48,3 +48,4 @@ export interface PostInteraction {
   postId: string;
   type: 'like' | 'unlike' | 'bookmark' | 'unbookmark';
 }
+
