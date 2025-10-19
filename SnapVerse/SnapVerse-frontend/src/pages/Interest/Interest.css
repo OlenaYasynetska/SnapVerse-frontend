@@ -1,0 +1,301 @@
+.interest-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.interest-content {
+  flex: 1;
+  margin-left: 240px;
+  padding: 20px 0;
+  background: #ffffff;
+  min-height: 100vh;
+}
+
+.interest-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.interest-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #262626;
+  margin: 0 0 8px 0;
+}
+
+.interest-header p {
+  font-size: 16px;
+  color: #8e8e8e;
+  margin: 0;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 316.99px;
+  gap: 1px;
+  max-width: 975px;
+  margin: 0 auto;
+  background: #ffffff;
+}
+
+/* Photo Block Sizes */
+.photo-block.small {
+  grid-row: span 1;
+  grid-column: span 1;
+}
+
+.photo-block.large {
+  grid-row: span 2;
+  grid-column: span 1;
+}
+.post-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.post-modal-content {
+  background: white;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.post-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-user-info h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #262626;
+}
+
+.post-user-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #8e8e8e;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #8e8e8e;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #f0f0f0;
+}
+
+.post-modal-image {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+}
+
+.post-modal-image img {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.post-modal-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #dbdbdb;
+}
+
+.post-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn:hover {
+  background: #f0f0f0;
+}
+
+.action-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.post-likes {
+  margin-bottom: 8px;
+}
+
+.post-likes span {
+  font-weight: 600;
+  color: #262626;
+  font-size: 14px;
+}
+
+.post-caption {
+  margin-bottom: 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.post-caption strong {
+  color: #262626;
+  font-weight: 600;
+}
+
+.post-comments a {
+  color: #8e8e8e;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.post-comments a:hover {
+  color: #262626;
+}
+
+/* Footer Styles */
+.interest-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  padding: 16px 0;
+  z-index: 100;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 12px;
+}
+
+.footer-link {
+  color: #8e8e8e;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #262626;
+}
+
+.footer-copyright {
+  text-align: center;
+  color: #8e8e8e;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .interest-content {
+    margin-left: 0;
+    padding: 16px 0;
+    padding-bottom: 100px; /* Отступ для фиксированного footer */
+  }
+  
+  .posts-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    max-width: 100%;
+    margin: 0 16px;
+  }
+  
+  .interest-header h1 {
+    font-size: 24px;
+  }
+  
+  .post-modal {
+    padding: 10px;
+  }
+  
+  .post-modal-content {
+    max-height: 95vh;
+  }
+  
+  .footer-nav {
+    gap: 16px;
+  }
+  
+  .footer-link {
+    font-size: 12px;
+  }
+  
+  .footer-copyright {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .posts-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    margin: 0 8px;
+  }
+  
+  .footer-nav {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-link {
+    font-size: 11px;
+  }
+  
+  .footer-copyright {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,269 @@
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 245px;
+  padding: 20px;
+  max-width: calc(100vw - 245px);
+}
+
+.feed-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.post-feed {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.welcome-message {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 40px auto;
+  max-width: 400px;
+}
+
+.welcome-message h1 {
+  color: #333;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.welcome-message p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #f5c6cb;
+  text-align: center;
+}
+
+.loading-message {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 16px;
+}
+
+.load-more-container {
+  margin-top: 20px;
+  padding: 0 20px;
+}
+
+.end-of-feed {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.end-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  /* background: linear-gradient(135deg, #8b5cf6, #a855f7); */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.end-of-feed h3 {
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.end-of-feed p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.bottom-navigation {
+  margin-top: 40px;
+  padding: 20px 0;
+  border-top: 1px solid #e1e5e9;
+  text-align: center;
+}
+
+.bottom-nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.bottom-nav-link {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.bottom-nav-link:hover {
+  color: #007bff;
+}
+
+.copyright {
+  color: #666;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.end-of-feed {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 20px 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+}
+
+.end-icon {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.end-icon img {
+  width: 83px;
+  height: 84px;
+  background: transparent;
+}
+
+.end-of-feed h3 {
+  color: #262626;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.3px;
+}
+
+.end-of-feed p {
+  color: #8e8e8e;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Mobile responsive */
+@media (max-width: 1024px) {
+  .main-content {
+    margin-left: 200px;
+    max-width: calc(100vw - 200px);
+  }
+  
+  .post-feed {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 80px;
+    max-width: calc(100vw - 80px);
+    padding: 16px;
+  }
+  
+  .feed-container {
+    max-width: 100%;
+  }
+  
+  .post-feed {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .welcome-message {
+    padding: 40px 16px;
+    margin: 20px 0;
+  }
+  
+  .welcome-message h1 {
+    font-size: 24px;
+  }
+  
+  .welcome-message p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    margin-left: 60px;
+    max-width: calc(100vw - 60px);
+    padding: 12px;
+  }
+  
+  .welcome-message {
+    padding: 30px 12px;
+  }
+  
+  .welcome-message h1 {
+    font-size: 20px;
+  }
+  
+  .welcome-message p {
+    font-size: 13px;
+  }
+}
+
+/* Dark mode support - disabled */
+/* @media (prefers-color-scheme: dark) {
+  .main-layout {
+    background: #0a0a0a;
+  }
+  
+  .welcome-message {
+    background: #1a1a1a;
+    border: 1px solid #333;
+  }
+  
+  .welcome-message h1 {
+    color: #fff;
+  }
+  
+  .welcome-message p {
+    color: #999;
+  }
+  
+  .error-message {
+    background: #2d1b1b;
+    color: #f5c6cb;
+    border-color: #721c24;
+  }
+  
+  .loading-message {
+    color: #999;
+  }
+} */

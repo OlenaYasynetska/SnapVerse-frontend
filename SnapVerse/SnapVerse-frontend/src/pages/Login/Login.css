@@ -1,0 +1,307 @@
+/* Main page container */
+.login-page {
+  min-height: 100vh;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  max-width: 935px;
+  width: 100%;
+  height: 765px;;
+}
+
+/* Phones Container */
+.phones-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  width: 380.31px;
+  height: 581.14px;
+}
+
+.phone-mockup {
+  position: absolute;
+  width: 250px;
+  height: 538.83px;
+  background: transparent;
+  border-radius: 25px;
+  padding: 15px;
+  /* box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); */
+  overflow: hidden;
+}
+
+.phone-back {
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  opacity: 0.8;
+  background: transparent;
+  width: 380.31px;
+  height: 581.14px;
+}
+
+.phone-front {
+  right: 0;
+  top: 55px;
+  transform: translateX(-15px);
+  z-index: 2;
+  background: transparent;
+  width: 235px;
+  height: 450px;
+  border-radius: 30px;
+}
+
+.phone-frame {
+  width: 100%;
+  height: 581px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.phone-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  background: transparent;
+  mix-blend-mode: normal;
+}
+
+/* Specific styles for background_login.png */
+.phone-back .phone-image {
+  object-fit: contain;
+  background: transparent;
+  border-radius: 20px;
+  width: 380.31px;
+  height: 581.14px;
+}
+
+/* Specific styles for login.png */
+.phone-front .phone-image {
+  object-fit: cover;
+  background: transparent;
+  border-radius: 20px;
+  width: 250px;
+  height: 460px;
+}
+
+/* Additional specific styling for phone containers */
+.phone-back .phone-frame {
+  background: transparent;
+  border: none;
+  width: 100%;
+  height: 581.14px;
+}
+
+.phone-front .phone-frame {
+  background: transparent;
+  border: none;
+  width: 100%;
+  height: 460px;
+}
+
+/* Form Container */
+.form-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-form-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 350px;
+  height: 509px;
+  background: white;
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Input field specific styles */
+.login-form input {
+  width: 100%;
+  height: 40px;
+  margin: 0 auto 12px auto;
+  display: block;
+  padding: 12px;
+  border: 1px solid #e1e5e9;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.login-header {
+  margin-bottom: 30px;
+}
+
+.logo-text {
+  font-size: 48px;
+  font-weight: bold;
+  color: #000;
+  margin: 0 0 40px 0;
+  font-family: 'Billabong', 'Brush Script MT', cursive;
+  letter-spacing: 1px;
+}
+
+.login-error {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  /* gap: 16px; */
+  /* margin-bottom: 20px; */
+  align-items: center;
+}
+
+.login-form .input-wrapper {
+  width: 100%;
+  /* margin-bottom: 12px; */
+}
+
+.login-form button {
+  width: 100%;
+  height: 40px;
+  margin: 12px auto 0 auto;
+  background: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-separator {
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.separator-line {
+  flex: 1;
+  height: 1px;
+  background: #e1e5e9;
+}
+
+.separator-text {
+  padding: 0 16px;
+  color: #8e8e8e;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.login-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+
+.login-link {
+  color: #0095f6;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.login-link:hover {
+  text-decoration: underline;
+}
+
+.signup-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup-text {
+  font-size: 14px;
+  color: #8e8e8e;
+  margin: 0;
+  text-align: center;
+}
+
+.signup-link {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .login-container {
+    gap: 40px;
+  }
+  
+  .phones-container {
+    width: 300px;
+    height: 458px;
+  }
+  
+  .phone-mockup {
+    width: 150px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+  }
+  
+  .phones-container {
+    width: 250px;
+    height: 382px;
+  }
+  
+  .phone-mockup {
+    width: 125px;
+    height: 250px;
+  }
+  
+  .login-card {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    min-height: 411.98px;
+  }
+  
+  .logo-text {
+    font-size: 36px;
+  }
+}
